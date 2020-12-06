@@ -50,7 +50,7 @@ First of the other page need to include the following scripts:
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 <script src="https://code.highcharts.com/highcharts.js"></script>
 <script src="https://code.highcharts.com/highcharts-3d.js"></script>
-<script src="js/chart_import.js"></script>
+<script src="https://raw.githubusercontent.com/WarcraftPriests/WarcraftPriests.github.io/master/js/chart_import.js"></script>
 ```
 
 And then the following "code" block needs to be added :
